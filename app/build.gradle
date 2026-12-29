@@ -1,0 +1,17 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.apcinet.floatapp'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.apcinet.floatapp'
+        minSdk 28
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
